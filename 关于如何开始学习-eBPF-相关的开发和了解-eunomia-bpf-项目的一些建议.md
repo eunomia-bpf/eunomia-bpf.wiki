@@ -17,7 +17,7 @@
 
 ## 了解如何开发 eBPF 程序？
 
-eunomia-bpf 的 eBPF 教程文档（正在完善中）：https://github.com/eunomia-bpf/bpf-developer-tutorial
+我们自己编写的 eBPF 教程文档（正在完善中）：https://github.com/eunomia-bpf/bpf-developer-tutorial
 
 了解并尝试一下主流的 eBPF 开发框架：
 
