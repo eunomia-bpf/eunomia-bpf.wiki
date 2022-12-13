@@ -11,10 +11,6 @@
 
 （4-6h）
 
-## 了解一下 WASM 是什么？它有什么作用？能拿来做什么？（可选）
-
-- 请自行求助搜索引擎或 ChatGPT（大概2-3h）
-
 ## 了解如何开发 eBPF 程序？
 
 我们自己编写的 eBPF 教程文档（正在完善中）：https://github.com/eunomia-bpf/bpf-developer-tutorial
@@ -34,3 +30,7 @@
 - 翻一翻 https://eunomia-bpf.github.io/
 - 尝试一下 https://github.com/eunomia-bpf/eunomia-bpf/tree/master/examples/bpftools 里面的例子
 - 学习一下 https://github.com/eunomia-bpf/bpf-developer-tutorial
+
+## 了解一下 WASM 是什么？它有什么作用？能拿来做什么？（可选）
+
+- 请自行求助搜索引擎或 ChatGPT（大概2-3h）
