@@ -1,4 +1,4 @@
-### 了解 eBPF 是什么？它有什么作用？能拿来做什么？
+## 了解 eBPF 是什么？它有什么作用？能拿来做什么？
 
 - Google 或者其他搜索引擎查找：eBPF
 - 询问 ChatGPT 之类的东西：eBPF 是什么？
@@ -27,3 +27,10 @@ eunomia-bpf 的 eBPF 教程文档（正在完善中）：https://github.com/euno
 尽可能地上手跑一下 bcc 和 libbpf，了解一下这些框架的开发方式，也试用一下 eunomia-bpf；（大概10-20h）
 
 有任何问题或者想了解的东西，都可以在本项目的 discussions 里面开始讨论（
+
+## 了解 eunomia-bpf
+
+- 可以先阅读本项目的 README.md
+- 翻一翻 https://eunomia-bpf.github.io/
+- 尝试一下 https://github.com/eunomia-bpf/eunomia-bpf/tree/master/examples/bpftools 里面的例子
+- 学习一下 https://github.com/eunomia-bpf/bpf-developer-tutorial
