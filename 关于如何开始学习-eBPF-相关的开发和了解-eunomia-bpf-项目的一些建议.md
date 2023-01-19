@@ -11,7 +11,7 @@
 
 （4-6h）
 
-## 了解如何开发 eBPF 程序？
+## 了解如何开发 eBPF 程序？如何开发用户态和内核态的两个部分的程序?
 
 我们自己编写的 eBPF 教程文档（正在完善中）：https://github.com/eunomia-bpf/bpf-developer-tutorial
 
