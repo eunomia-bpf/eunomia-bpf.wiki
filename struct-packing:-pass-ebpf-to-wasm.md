@@ -1,0 +1,1 @@
+https://www.joshcaratelli.com/blog/struct-packing
