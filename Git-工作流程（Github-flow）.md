@@ -1,8 +1,14 @@
-参考资料：
+
+
+## 参考资料
 
 https://zhuanlan.zhihu.com/p/39148914
 
-新建feature 功能分支
+https://cloud.google.com/architecture/devops/devops-tech-trunk-based-development?hl=zh-cn
+
+所有开发基于主干完成。
+
+##流程
 
 当开放人员在进行项目功能迭代开发时，基于 master 分支，新建一个分支出来：
 
