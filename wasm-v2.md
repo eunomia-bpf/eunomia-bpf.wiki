@@ -1,7 +1,16 @@
+# 特性
+
 - base on libbpf and wamr
 - 400 行不到的代码（运行时）
 - 内核态和 wasm 之间无序列化，共享内存（无内存拷贝）的双向通信，极大地提高了性能
-- 可以访问几乎所有的 eBPF 底层 map 类型
+- 可以访问几乎所有的 eBPF 底层 map 类型，以及 perf event 和 ring buffer，获得完善的 ebpf 能力
 - 可以通过 bpftool（我们修改过的版本）自动生成用户态 c skel
 
+# 效果
 
+- 几乎可以移植任何类型的 eBPF 应用到 wasm，稳定性也大大提高了（代码够少）
+- 提供 wasm 在用户态和 ebpf 在内核态的双向高速通道，带来更多的可能性
+
+# 文章
+
+- 400 行从零开始实现 Wasm + eBPF 运行时：基于 libbpf 和 WAMR
