@@ -14,3 +14,5 @@
 # 文章
 
 - 400 行从零开始实现 Wasm + eBPF 运行时：基于 libbpf 和 WAMR
+
+https://github.com/WebAssembly/WASI/issues/513
