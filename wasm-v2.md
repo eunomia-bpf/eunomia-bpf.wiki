@@ -6,6 +6,7 @@
 - 可以访问几乎所有的 eBPF 底层 map 类型，以及 perf event 和 ring buffer，获得完善的 ebpf 能力
 - 可以通过 bpftool（我们修改过的版本）自动生成用户态 c skel
 - 和 libbpf-bootstrap 几乎一致的、简单便捷的开发体验，甚至还更简单一些（不需要编译和链接 libbpf 代码，只需要 包含一个简单的头文件库）
+- wasm 有很多系统相关的结构体类型缺失，可以用生成的 vmlinux 补足这一点，实现方便的 host 和 wasm 之间的交互和通信，也更方便移植代码；
 
 # 效果
 
